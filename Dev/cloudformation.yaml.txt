@@ -1,0 +1,17 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Description: Simple DevOps CI/CD Project
+
+Resources:
+
+  MyEC2Instance:
+    Type: AWS::EC2::Instance
+
+    Properties:
+      ImageId: ami-0960c2f9139091f16
+
+      InstanceType: t2.micro
+
+      Tags:
+        - Key: Name
+          Value: DevOps-Server

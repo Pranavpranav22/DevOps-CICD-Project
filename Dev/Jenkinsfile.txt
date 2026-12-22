@@ -1,0 +1,26 @@
+pipeline {
+
+    agent any
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                echo 'Getting code from GitHub'
+            }
+        }
+
+        stage('Validate') {
+            steps {
+                echo 'Validating CloudFormation template'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying infrastructure to AWS'
+            }
+        }
+
+    }
+}
